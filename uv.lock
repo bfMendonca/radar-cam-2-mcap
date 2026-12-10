@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -461,14 +461,14 @@ wheels = [
 
 [[package]]
 name = "mcap-ros2-support"
-version = "0.6.0"
+version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mcap" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/49/40/2ffa9b837d3f243d889fa6a115db642033d9d3fd6a98abcfbf5eb66a943f/mcap_ros2_support-0.6.0.tar.gz", hash = "sha256:eb3058fa9dfba1c4e828fed1c02d133d2361db6446cf3f54b850de3b612fcb34", size = 24568, upload-time = "2026-10-19T17:50:49.816Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/71/61/4023909d5e748dfb04b9b003af9dc9d16cc06d4e3e93296da66e1cb230a6/mcap_ros2_support-0.7.0.tar.gz", hash = "sha256:de6b7cc5449b5c198f46138d89d105431b6f437ef47b5aeb59e931ee9c83367f", size = 26760, upload-time = "2026-12-02T19:40:09.622Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8a/19/0dfd9356fa4eac4efd68fbde35242f3f04fa500f53fc7149579611318f3b/mcap_ros2_support-0.6.0-py3-none-any.whl", hash = "sha256:0b5f86c88432a1370b6c8f0e8a26d1403dc02495d751052e3dd9f9a0679645ef", size = 22585, upload-time = "2026-10-19T17:50:48.551Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/b1/4dd1887c49bef703f47d56a3c8622e54098b123665c463c69722f8d619c4/mcap_ros2_support-0.7.0-py3-none-any.whl", hash = "sha256:865841fcd3af182f87a4ba94c274e027beced069c42134760e6fd1fec2e6268a", size = 23358, upload-time = "2026-12-02T19:40:08.347Z" },
 ]
 
 [[package]]
@@ -868,6 +868,7 @@ wheels = [
 name = "radar-cam-2-mcap"
 version = "0.1.0"
 source = { editable = "." }
+default-groups = ["dev", "test"]
 dependencies = [
     { name = "av", version = "18.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "av", version = "19.0.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
